@@ -1,7 +1,6 @@
 
 [app]
 android.build_tools_version = 35.0.0
-android.api = 35
 title = MY AI
 package.name = myai
 package.domain = org.som
